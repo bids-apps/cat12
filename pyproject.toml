@@ -10,7 +10,7 @@ dependencies = [
     "jinja2"
 ]
 dynamic = ["version"]
-license = {text = "MIT"}
+license = { text = "MIT" }
 name = "cat12"
 readme = "README.md"
 requires-python = ">=3.9"
